@@ -1,0 +1,810 @@
+[
+    {
+        "t": 0.0,
+        "magnetization_x": -3.5735303605122197e-16,
+        "magnetization_z": 0.9999999999999984,
+        "correlation_zz": 0.9999999999999984,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 2.2423985526704407e-15
+    },
+    {
+        "t": 0.1,
+        "magnetization_x": 0.01480137215011355,
+        "magnetization_z": 0.9950455580496966,
+        "correlation_zz": 0.9901324185665894,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 2.676296679338283e-06
+    },
+    {
+        "t": 0.2,
+        "magnetization_x": 0.05688674867574208,
+        "magnetization_z": 0.9807159250063502,
+        "correlation_zz": 0.9620755008828363,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.0001225060275727863
+    },
+    {
+        "t": 0.30000000000000004,
+        "magnetization_x": 0.11976826084760483,
+        "magnetization_z": 0.9585181029259394,
+        "correlation_zz": 0.9201544927682617,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.0010355232997520598
+    },
+    {
+        "t": 0.4,
+        "magnetization_x": 0.194089053235599,
+        "magnetization_z": 0.9306707045135942,
+        "correlation_zz": 0.870607297842932,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.004308852200693146
+    },
+    {
+        "t": 0.5,
+        "magnetization_x": 0.2694653519688332,
+        "magnetization_z": 0.8997311633207753,
+        "correlation_zz": 0.8203564320207762,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.012011195660457838
+    },
+    {
+        "t": 0.6000000000000001,
+        "magnetization_x": 0.33646413634454964,
+        "magnetization_z": 0.8681905792686884,
+        "correlation_zz": 0.7756905757702985,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.02577237106388204
+    },
+    {
+        "t": 0.7000000000000001,
+        "magnetization_x": 0.3882889659132964,
+        "magnetization_z": 0.8381182901092061,
+        "correlation_zz": 0.7411406893911338,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.045921742556433956
+    },
+    {
+        "t": 0.8,
+        "magnetization_x": 0.42182430016744543,
+        "magnetization_z": 0.8109227268852329,
+        "correlation_zz": 0.7187837998883679,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.07122305724634594
+    },
+    {
+        "t": 0.9,
+        "magnetization_x": 0.43784501115999797,
+        "magnetization_z": 0.7872653900657599,
+        "correlation_zz": 0.7081033258933329,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.0992928948728585
+    },
+    {
+        "t": 1.0,
+        "magnetization_x": 0.44039378639145527,
+        "magnetization_z": 0.7671288532642787,
+        "correlation_zz": 0.7064041424056948,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.12742174557671065
+    },
+    {
+        "t": 1.1,
+        "magnetization_x": 0.4355170569011808,
+        "magnetization_z": 0.7500065156216036,
+        "correlation_zz": 0.7096552953992112,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.15340740733209993
+    },
+    {
+        "t": 1.2000000000000002,
+        "magnetization_x": 0.42968542689425776,
+        "magnetization_z": 0.7351589226264028,
+        "correlation_zz": 0.7135430487371598,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.17612383758975114
+    },
+    {
+        "t": 1.3,
+        "magnetization_x": 0.42827687168058265,
+        "magnetization_z": 0.7218732019875296,
+        "correlation_zz": 0.7144820855462765,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.19573652838415329
+    },
+    {
+        "t": 1.4000000000000001,
+        "magnetization_x": 0.4344610411472592,
+        "magnetization_z": 0.7096689106634394,
+        "correlation_zz": 0.7103593059018252,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.21360340048026544
+    },
+    {
+        "t": 1.5,
+        "magnetization_x": 0.4487046896666228,
+        "magnetization_z": 0.6984121680561352,
+        "correlation_zz": 0.7008635402222498,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.2319244271866382
+    },
+    {
+        "t": 1.6,
+        "magnetization_x": 0.4689542702074264,
+        "magnetization_z": 0.6883248006951636,
+        "correlation_zz": 0.6873638198617138,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.25318297942824214
+    },
+    {
+        "t": 1.7000000000000002,
+        "magnetization_x": 0.49138488852395656,
+        "magnetization_z": 0.679900050696399,
+        "correlation_zz": 0.6724100743173606,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.279446261227312
+    },
+    {
+        "t": 1.8,
+        "magnetization_x": 0.5114768597032695,
+        "magnetization_z": 0.6737557185485958,
+        "correlation_zz": 0.6590154268644852,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.31167616603987025
+    },
+    {
+        "t": 1.9000000000000001,
+        "magnetization_x": 0.5251221327659544,
+        "magnetization_z": 0.6704658441716259,
+        "correlation_zz": 0.6499185781560286,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.34926773498508457
+    },
+    {
+        "t": 2.0,
+        "magnetization_x": 0.5294839508617842,
+        "magnetization_z": 0.6704120013296347,
+        "correlation_zz": 0.6470106994254754,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.3899968512505523
+    },
+    {
+        "t": 2.1,
+        "magnetization_x": 0.523424178720318,
+        "magnetization_z": 0.6736861206784002,
+        "correlation_zz": 0.6510505475197862,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.43042067419227925
+    },
+    {
+        "t": 2.2,
+        "magnetization_x": 0.5074457693806356,
+        "magnetization_z": 0.6800613890618656,
+        "correlation_zz": 0.661702820412908,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.46661277415167024
+    },
+    {
+        "t": 2.3000000000000003,
+        "magnetization_x": 0.4832349477728707,
+        "magnetization_z": 0.6890301548132504,
+        "correlation_zz": 0.6778433681514175,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.49501632586784117
+    },
+    {
+        "t": 2.4000000000000004,
+        "magnetization_x": 0.452991396292077,
+        "magnetization_z": 0.6998920516247312,
+        "correlation_zz": 0.6980057358052804,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.5131944708903666
+    },
+    {
+        "t": 2.5,
+        "magnetization_x": 0.41877804568584587,
+        "magnetization_z": 0.7118652648819594,
+        "correlation_zz": 0.7208146362094342,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.5203202837581266
+    },
+    {
+        "t": 2.6,
+        "magnetization_x": 0.38209550788923996,
+        "magnetization_z": 0.7241912044603991,
+        "correlation_zz": 0.7452696614071715,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.5173306310078223
+    },
+    {
+        "t": 2.7,
+        "magnetization_x": 0.34379993296831046,
+        "magnetization_z": 0.7362081940710522,
+        "correlation_zz": 0.7708000446877913,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.5067327565294164
+    },
+    {
+        "t": 2.8000000000000003,
+        "magnetization_x": 0.3043638594864345,
+        "magnetization_z": 0.7473815265849875,
+        "correlation_zz": 0.7970907603423752,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.49209294935917913
+    },
+    {
+        "t": 2.9000000000000004,
+        "magnetization_x": 0.2643631013847017,
+        "magnetization_z": 0.7572920359863076,
+        "correlation_zz": 0.8237579324101971,
+        "energy": -2.999999999999996,
+        "entanglement_entropy": 0.4772728738554319
+    },
+    {
+        "t": 3.0,
+        "magnetization_x": 0.22499344606074956,
+        "magnetization_z": 0.7655988956267337,
+        "correlation_zz": 0.850004369292832,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.4655408501116266
+    },
+    {
+        "t": 3.1,
+        "magnetization_x": 0.1884027724289673,
+        "magnetization_z": 0.7720005125255988,
+        "correlation_zz": 0.8743981517140201,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.4587706325917991
+    },
+    {
+        "t": 3.2,
+        "magnetization_x": 0.15767354946108736,
+        "magnetization_z": 0.7762173743666981,
+        "correlation_zz": 0.8948843003592734,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.45696630826275897
+    },
+    {
+        "t": 3.3000000000000003,
+        "magnetization_x": 0.13639459810560878,
+        "magnetization_z": 0.7780121091261168,
+        "correlation_zz": 0.9090702679295924,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.4585879824360657
+    },
+    {
+        "t": 3.4000000000000004,
+        "magnetization_x": 0.12789056510052554,
+        "magnetization_z": 0.7772471520996405,
+        "correlation_zz": 0.9147396232663147,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.4619286379745186
+    },
+    {
+        "t": 3.5,
+        "magnetization_x": 0.13429567168235307,
+        "magnetization_z": 0.7739638467330796,
+        "correlation_zz": 0.910469552211763,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.4658179199927591
+    },
+    {
+        "t": 3.6,
+        "magnetization_x": 0.15572987086516535,
+        "magnetization_z": 0.7684540789486212,
+        "correlation_zz": 0.8961800860898879,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.46949183628384294
+    },
+    {
+        "t": 3.7,
+        "magnetization_x": 0.18983728085023865,
+        "magnetization_z": 0.7612914509135308,
+        "correlation_zz": 0.8734418127665059,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.4726229477988118
+    },
+    {
+        "t": 3.8000000000000003,
+        "magnetization_x": 0.23187394161060176,
+        "magnetization_z": 0.7532959216063171,
+        "correlation_zz": 0.8454173722595968,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.4757080655320046
+    },
+    {
+        "t": 3.9000000000000004,
+        "magnetization_x": 0.2754003048928042,
+        "magnetization_z": 0.745422747583629,
+        "correlation_zz": 0.8163997967381287,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.4803363610579646
+    },
+    {
+        "t": 4.0,
+        "magnetization_x": 0.3134760044064026,
+        "magnetization_z": 0.738589054437921,
+        "correlation_zz": 0.7910159970623964,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.488703431268422
+    },
+    {
+        "t": 4.1000000000000005,
+        "magnetization_x": 0.34011157778194545,
+        "magnetization_z": 0.7334728697911039,
+        "correlation_zz": 0.7732589481453682,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.5025926868448993
+    },
+    {
+        "t": 4.2,
+        "magnetization_x": 0.35164301897065753,
+        "magnetization_z": 0.7303331397006018,
+        "correlation_zz": 0.7655713206862265,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.5224709039809973
+    },
+    {
+        "t": 4.3,
+        "magnetization_x": 0.34768683560796704,
+        "magnetization_z": 0.7289002501803672,
+        "correlation_zz": 0.7682087762613533,
+        "energy": -2.9999999999999933,
+        "entanglement_entropy": 0.5470943263209236
+    },
+    {
+        "t": 4.4,
+        "magnetization_x": 0.33141217125608846,
+        "magnetization_z": 0.7283735678427585,
+        "correlation_zz": 0.7790585524959392,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.5737655214079954
+    },
+    {
+        "t": 4.5,
+        "magnetization_x": 0.30901666284125345,
+        "magnetization_z": 0.7275383070704464,
+        "correlation_zz": 0.7939888914391626,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.5990585081561176
+    },
+    {
+        "t": 4.6000000000000005,
+        "magnetization_x": 0.28847922423071437,
+        "magnetization_z": 0.7249848371554397,
+        "correlation_zz": 0.8076805171795218,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.6196412465528159
+    },
+    {
+        "t": 4.7,
+        "magnetization_x": 0.2778405228156091,
+        "magnetization_z": 0.7193871906205075,
+        "correlation_zz": 0.8147729847895924,
+        "energy": -2.999999999999996,
+        "entanglement_entropy": 0.6328741204765808
+    },
+    {
+        "t": 4.800000000000001,
+        "magnetization_x": 0.2833859677898753,
+        "magnetization_z": 0.7097811891241873,
+        "correlation_zz": 0.8110760214734145,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.6370713536502299
+    },
+    {
+        "t": 4.9,
+        "magnetization_x": 0.30814410363460454,
+        "magnetization_z": 0.6957807113497027,
+        "correlation_zz": 0.7945705975769286,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.6315407721068458
+    },
+    {
+        "t": 5.0,
+        "magnetization_x": 0.35105354410243755,
+        "magnetization_z": 0.6776837077935361,
+        "correlation_zz": 0.7659643039317064,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.6166374347218273
+    },
+    {
+        "t": 5.1000000000000005,
+        "magnetization_x": 0.407006113375263,
+        "magnetization_z": 0.6564441898084303,
+        "correlation_zz": 0.7286625910831561,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.5940112442342188
+    },
+    {
+        "t": 5.2,
+        "magnetization_x": 0.4677761512930272,
+        "magnetization_z": 0.6335163000227876,
+        "correlation_zz": 0.6881492324713134,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.5670247522283542
+    },
+    {
+        "t": 5.300000000000001,
+        "magnetization_x": 0.5236427640344561,
+        "magnetization_z": 0.6106043846596791,
+        "correlation_zz": 0.6509048239770276,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.5410517311194817
+    },
+    {
+        "t": 5.4,
+        "magnetization_x": 0.5653517835533385,
+        "magnetization_z": 0.589372321346489,
+        "correlation_zz": 0.6230988109644393,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.5230929279268238
+    },
+    {
+        "t": 5.5,
+        "magnetization_x": 0.5859858062000263,
+        "magnetization_z": 0.5711722264078672,
+        "correlation_zz": 0.6093427958666475,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.5200103791490179
+    },
+    {
+        "t": 5.6000000000000005,
+        "magnetization_x": 0.5823327022263466,
+        "magnetization_z": 0.5568462552185361,
+        "correlation_zz": 0.6117781985157673,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.5355732941058513
+    },
+    {
+        "t": 5.7,
+        "magnetization_x": 0.5554598937441452,
+        "magnetization_z": 0.546637727285991,
+        "correlation_zz": 0.629693404170568,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.5686332931257116
+    },
+    {
+        "t": 5.800000000000001,
+        "magnetization_x": 0.5103850543245765,
+        "magnetization_z": 0.5402236634986841,
+        "correlation_zz": 0.6597432971169472,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.6141755813517825
+    },
+    {
+        "t": 5.9,
+        "magnetization_x": 0.45493945035300937,
+        "magnetization_z": 0.5368554360664755,
+        "correlation_zz": 0.696707033097992,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.6656976100043444
+    },
+    {
+        "t": 6.0,
+        "magnetization_x": 0.39809886758377383,
+        "magnetization_z": 0.53557282550035,
+        "correlation_zz": 0.7346007549441491,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.7170472291397778
+    },
+    {
+        "t": 6.1000000000000005,
+        "magnetization_x": 0.34816716741370674,
+        "magnetization_z": 0.5354434087596107,
+        "correlation_zz": 0.7678885550575267,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.7633458479992699
+    },
+    {
+        "t": 6.2,
+        "magnetization_x": 0.31121464730298753,
+        "magnetization_z": 0.5357761359567392,
+        "correlation_zz": 0.7925235684646734,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.8012645539208454
+    },
+    {
+        "t": 6.300000000000001,
+        "magnetization_x": 0.29009630052760116,
+        "magnetization_z": 0.5362654087992362,
+        "correlation_zz": 0.8066024663149308,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8289666363192056
+    },
+    {
+        "t": 6.4,
+        "magnetization_x": 0.2842254851673255,
+        "magnetization_z": 0.5370381766134885,
+        "correlation_zz": 0.8105163432217812,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8459289235037923
+    },
+    {
+        "t": 6.5,
+        "magnetization_x": 0.29009516366311994,
+        "magnetization_z": 0.5385980738073082,
+        "correlation_zz": 0.8066032242245851,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8527227279096279
+    },
+    {
+        "t": 6.6000000000000005,
+        "magnetization_x": 0.30236748646995343,
+        "magnetization_z": 0.5416829151987387,
+        "correlation_zz": 0.798421675686696,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8507462940769125
+    },
+    {
+        "t": 6.7,
+        "magnetization_x": 0.3152341709221202,
+        "magnetization_z": 0.5470701648067948,
+        "correlation_zz": 0.7898438860519181,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8419057723161685
+    },
+    {
+        "t": 6.800000000000001,
+        "magnetization_x": 0.32371118561484735,
+        "magnetization_z": 0.5553752436590897,
+        "correlation_zz": 0.7841925429234337,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8283087941713697
+    },
+    {
+        "t": 6.9,
+        "magnetization_x": 0.324577048303194,
+        "magnetization_z": 0.5668873757091992,
+        "correlation_zz": 0.7836153011312021,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.8120606175301401
+    },
+    {
+        "t": 7.0,
+        "magnetization_x": 0.3167783095731921,
+        "magnetization_z": 0.581477113176437,
+        "correlation_zz": 0.7888144602845368,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.795178517504398
+    },
+    {
+        "t": 7.1000000000000005,
+        "magnetization_x": 0.30127552031113747,
+        "magnetization_z": 0.5985913330680463,
+        "correlation_zz": 0.7991496531259066,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.779530312374059
+    },
+    {
+        "t": 7.2,
+        "magnetization_x": 0.2804475165554127,
+        "magnetization_z": 0.6173300289107385,
+        "correlation_zz": 0.8130349889630565,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.7666713202978915
+    },
+    {
+        "t": 7.300000000000001,
+        "magnetization_x": 0.2572737387644962,
+        "magnetization_z": 0.6365802345473494,
+        "correlation_zz": 0.8284841741570008,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.7575456597979154
+    },
+    {
+        "t": 7.4,
+        "magnetization_x": 0.23454898897532184,
+        "magnetization_z": 0.6551709022990408,
+        "correlation_zz": 0.8436340073497838,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.752172397916115
+    },
+    {
+        "t": 7.5,
+        "magnetization_x": 0.21434698040064842,
+        "magnetization_z": 0.6720114296204459,
+        "correlation_zz": 0.8571020130662327,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.7495226351544626
+    },
+    {
+        "t": 7.6000000000000005,
+        "magnetization_x": 0.19785263033716657,
+        "magnetization_z": 0.686185694414031,
+        "correlation_zz": 0.8680982464418872,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.7477120246831239
+    },
+    {
+        "t": 7.7,
+        "magnetization_x": 0.1855581667667382,
+        "magnetization_z": 0.6969897872154098,
+        "correlation_zz": 0.8762945554888396,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.7444407769095651
+    },
+    {
+        "t": 7.800000000000001,
+        "magnetization_x": 0.1777016354237464,
+        "magnetization_z": 0.7039198767911022,
+        "correlation_zz": 0.8815322430508337,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.7374797575566997
+    },
+    {
+        "t": 7.9,
+        "magnetization_x": 0.1747519183976976,
+        "magnetization_z": 0.706631098662944,
+        "correlation_zz": 0.8834987210681999,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.7250253735309156
+    },
+    {
+        "t": 8.0,
+        "magnetization_x": 0.17773301115329987,
+        "magnetization_z": 0.7048946444092165,
+        "correlation_zz": 0.881511325897798,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.7058759131036622
+    },
+    {
+        "t": 8.1,
+        "magnetization_x": 0.18823489882784092,
+        "magnetization_z": 0.6985767274292322,
+        "correlation_zz": 0.8745100674481043,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.6795032922654328
+    },
+    {
+        "t": 8.200000000000001,
+        "magnetization_x": 0.20806279530494468,
+        "magnetization_z": 0.68765141991958,
+        "correlation_zz": 0.8612914697967016,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.6461294753604055
+    },
+    {
+        "t": 8.3,
+        "magnetization_x": 0.23860014874257102,
+        "magnetization_z": 0.6722437621238996,
+        "correlation_zz": 0.8409332341716175,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.6068661076967278
+    },
+    {
+        "t": 8.4,
+        "magnetization_x": 0.28006707491266436,
+        "magnetization_z": 0.6526854973178887,
+        "correlation_zz": 0.8132886167248887,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.5638985288111601
+    },
+    {
+        "t": 8.5,
+        "magnetization_x": 0.3309123657749435,
+        "magnetization_z": 0.6295581012658926,
+        "correlation_zz": 0.7793917561500359,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.5206396486122451
+    },
+    {
+        "t": 8.6,
+        "magnetization_x": 0.38756490608871513,
+        "magnetization_z": 0.6036990489793919,
+        "correlation_zz": 0.7416233959408547,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.4817288872834607
+    },
+    {
+        "t": 8.700000000000001,
+        "magnetization_x": 0.4446891538625305,
+        "magnetization_z": 0.5761570749906447,
+        "correlation_zz": 0.7035405640916446,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.4526698749327891
+    },
+    {
+        "t": 8.8,
+        "magnetization_x": 0.4959587130939036,
+        "magnetization_z": 0.5480973320245208,
+        "correlation_zz": 0.6693608579373957,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.4388580821281996
+    },
+    {
+        "t": 8.9,
+        "magnetization_x": 0.5352160346029075,
+        "magnetization_z": 0.5206729838720199,
+        "correlation_zz": 0.6431893102647266,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.44400603549089523
+    },
+    {
+        "t": 9.0,
+        "magnetization_x": 0.5577647847842624,
+        "magnetization_z": 0.4948909940869852,
+        "correlation_zz": 0.6281568101438235,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.46865083684771935
+    },
+    {
+        "t": 9.1,
+        "magnetization_x": 0.5614793903350452,
+        "magnetization_z": 0.4715033024368127,
+        "correlation_zz": 0.6256804064433015,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.5097976750395579
+    },
+    {
+        "t": 9.200000000000001,
+        "magnetization_x": 0.5474341496040217,
+        "magnetization_z": 0.45094927649633676,
+        "correlation_zz": 0.6350439002639838,
+        "energy": -2.999999999999995,
+        "entanglement_entropy": 0.5619637042160862
+    },
+    {
+        "t": 9.3,
+        "magnetization_x": 0.5198520415224559,
+        "magnetization_z": 0.4333629175493588,
+        "correlation_zz": 0.6534319723183608,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.6188274693342514
+    },
+    {
+        "t": 9.4,
+        "magnetization_x": 0.48532970339720727,
+        "magnetization_z": 0.4186423208788264,
+        "correlation_zz": 0.67644686440186,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.6746129117032977
+    },
+    {
+        "t": 9.5,
+        "magnetization_x": 0.4514724206985336,
+        "magnetization_z": 0.4065636189692681,
+        "correlation_zz": 0.6990183862009758,
+        "energy": -2.9999999999999942,
+        "entanglement_entropy": 0.7248502122397188
+    },
+    {
+        "t": 9.600000000000001,
+        "magnetization_x": 0.42522679670551977,
+        "magnetization_z": 0.3969108718526746,
+        "correlation_zz": 0.7165154688629849,
+        "energy": -2.999999999999994,
+        "entanglement_entropy": 0.7665433219152106
+    },
+    {
+        "t": 9.700000000000001,
+        "magnetization_x": 0.41128882177689274,
+        "magnetization_z": 0.3895895150887003,
+        "correlation_zz": 0.7258074521487365,
+        "energy": -2.9999999999999956,
+        "entanglement_entropy": 0.7979656449926358
+    },
+    {
+        "t": 9.8,
+        "magnetization_x": 0.41096597286709075,
+        "magnetization_z": 0.38469463524350445,
+        "correlation_zz": 0.7260226847552712,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8183818029802317
+    },
+    {
+        "t": 9.9,
+        "magnetization_x": 0.4217801391281857,
+        "magnetization_z": 0.38251542630403024,
+        "correlation_zz": 0.7188132405812077,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8279405013097995
+    },
+    {
+        "t": 10.0,
+        "magnetization_x": 0.4379332115211954,
+        "magnetization_z": 0.38347137075425203,
+        "correlation_zz": 0.7080445256525345,
+        "energy": -2.9999999999999947,
+        "entanglement_entropy": 0.8278020047801505
+    }
+]

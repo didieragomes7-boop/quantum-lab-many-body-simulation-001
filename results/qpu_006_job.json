@@ -1,0 +1,16 @@
+{
+    "job_id": "dcekpi7amn1s73arp3tg",
+    "backend": "ibm_marrakesh",
+    "steps": [
+        2,
+        5,
+        10
+    ],
+    "shots": 1024,
+    "initial_layout": [
+        87,
+        97,
+        107,
+        106
+    ]
+}

@@ -1,0 +1,429 @@
+[
+    {
+        "h": 0.0,
+        "ground_energy": -3.0,
+        "magnetization_x": 0.0,
+        "magnetization_z_squared": 1.0,
+        "correlation_zz": 1.0
+    },
+    {
+        "h": 0.05,
+        "ground_energy": -3.0037570161749523,
+        "magnetization_x": 0.03764017214717691,
+        "magnetization_z_squared": 0.9988210962576087,
+        "correlation_zz": 0.9987429939151736
+    },
+    {
+        "h": 0.1,
+        "ground_energy": -3.0151115237990713,
+        "magnetization_x": 0.07611028200410197,
+        "magnetization_z_squared": 0.995201359074867,
+        "correlation_zz": 0.9948891369991428
+    },
+    {
+        "h": 0.15000000000000002,
+        "ground_energy": -3.034308203057403,
+        "magnetization_x": 0.11618237072396662,
+        "magnetization_z_squared": 0.9889020283045482,
+        "correlation_zz": 0.9881995935410091
+    },
+    {
+        "h": 0.2,
+        "ground_energy": -3.0617348039537458,
+        "magnetization_x": 0.15850251299165052,
+        "magnetization_z_squared": 0.9795619207967463,
+        "correlation_zz": 0.9783109311868081
+    },
+    {
+        "h": 0.25,
+        "ground_energy": -3.097888882431409,
+        "magnetization_x": 0.20350768952983161,
+        "magnetization_z_squared": 0.9667591117095244,
+        "correlation_zz": 0.9647937309671919
+    },
+    {
+        "h": 0.30000000000000004,
+        "ground_energy": -3.1433267964028127,
+        "magnetization_x": 0.2513337411217571,
+        "magnetization_z_squared": 0.9501041695896315,
+        "correlation_zz": 0.9472421023522346
+    },
+    {
+        "h": 0.35000000000000003,
+        "ground_energy": -3.19859505609401,
+        "magnetization_x": 0.30173584155459915,
+        "magnetization_z_squared": 0.9293579171228354,
+        "correlation_zz": 0.9253882926391885
+    },
+    {
+        "h": 0.4,
+        "ground_energy": -3.26414983426477,
+        "magnetization_x": 0.354055888962097,
+        "magnetization_z_squared": 0.904549563050399,
+        "correlation_zz": 0.8992201373084716
+    },
+    {
+        "h": 0.45,
+        "ground_energy": -3.3402775486947833,
+        "magnetization_x": 0.40727012104128,
+        "magnetization_z_squared": 0.876055778563517,
+        "correlation_zz": 0.8690637769401598
+    },
+    {
+        "h": 0.5,
+        "ground_energy": -3.4270340889080795,
+        "magnetization_x": 0.4601264022710623,
+        "magnetization_z_squared": 0.8446023902713407,
+        "correlation_zz": 0.835593761455317
+    },
+    {
+        "h": 0.55,
+        "ground_energy": -3.524218289753874,
+        "magnetization_x": 0.5113411313966312,
+        "magnetization_z_squared": 0.8111760554367169,
+        "correlation_zz": 0.7997559335604268
+    },
+    {
+        "h": 0.6000000000000001,
+        "ground_energy": -3.631385808848746,
+        "magnetization_x": 0.5597952641566075,
+        "magnetization_z_squared": 0.7768724177125821,
+        "correlation_zz": 0.7626257249576288
+    },
+    {
+        "h": 0.65,
+        "ground_energy": -3.747896995734911,
+        "magnetization_x": 0.6046703617600686,
+        "magnetization_z_squared": 0.7427338937916916,
+        "correlation_zz": 0.7252513517195778
+    },
+    {
+        "h": 0.7000000000000001,
+        "ground_energy": -3.8729833462074166,
+        "magnetization_x": 0.6454972243679037,
+        "magnetization_z_squared": 0.709626973273607,
+        "correlation_zz": 0.6885303726590977
+    },
+    {
+        "h": 0.75,
+        "ground_energy": -4.005815566686047,
+        "magnetization_x": 0.682127609162628,
+        "magnetization_z_squared": 0.6781824457178842,
+        "correlation_zz": 0.6531442463993886
+    },
+    {
+        "h": 0.8,
+        "ground_energy": -4.145560913317093,
+        "magnetization_x": 0.7146612379607078,
+        "magnetization_z_squared": 0.6487933448511338,
+        "correlation_zz": 0.6195483172809437
+    },
+    {
+        "h": 0.8500000000000001,
+        "ground_energy": -4.291424281812285,
+        "magnetization_x": 0.7433610302987537,
+        "magnetization_z_squared": 0.6216498073771368,
+        "correlation_zz": 0.5879989262655045
+    },
+    {
+        "h": 0.9,
+        "ground_energy": -4.442673087115346,
+        "magnetization_x": 0.7685782497056054,
+        "magnetization_z_squared": 0.5967888350018505,
+        "correlation_zz": 0.5585971293917227
+    },
+    {
+        "h": 0.9500000000000001,
+        "ground_energy": -4.598649002612927,
+        "magnetization_x": 0.7906965799831787,
+        "magnetization_z_squared": 0.5741434895034215,
+        "correlation_zz": 0.5313339995589471
+    },
+    {
+        "h": 1.0,
+        "ground_energy": -4.7587704831436355,
+        "magnetization_x": 0.8100954854868435,
+        "magnetization_z_squared": 0.5535837526138068,
+        "correlation_zz": 0.5061295137320868
+    },
+    {
+        "h": 1.05,
+        "ground_energy": -4.922529595439157,
+        "magnetization_x": 0.8271291662381437,
+        "magnetization_z_squared": 0.5349468951875074,
+        "correlation_zz": 0.4828623657463175
+    },
+    {
+        "h": 1.1,
+        "ground_energy": -5.089485813291181,
+        "magnetization_x": 0.8421165072229115,
+        "magnetization_z_squared": 0.5180582287317401,
+        "correlation_zz": 0.461391060503456
+    },
+    {
+        "h": 1.1500000000000001,
+        "ground_energy": -5.25925855999108,
+        "magnetization_x": 0.8553380187518443,
+        "magnetization_z_squared": 0.5027442545190652,
+        "correlation_zz": 0.44156789124420087
+    },
+    {
+        "h": 1.2000000000000002,
+        "ground_energy": -5.431519582737499,
+        "magnetization_x": 0.8670368109711861,
+        "magnetization_z_squared": 0.4888403259870525,
+        "correlation_zz": 0.4232476300252678
+    },
+    {
+        "h": 1.25,
+        "ground_energy": -5.605985753970238,
+        "magnetization_x": 0.8774216306306917,
+        "magnetization_z_squared": 0.4761946024873075,
+        "correlation_zz": 0.40629253360559214
+    },
+    {
+        "h": 1.3,
+        "ground_energy": -5.7824125799273975,
+        "magnetization_x": 0.8866707436718434,
+        "magnetization_z_squared": 0.46466963005589135,
+        "correlation_zz": 0.39057490427793806
+    },
+    {
+        "h": 1.35,
+        "ground_energy": -5.960588508930073,
+        "magnetization_x": 0.8949359661022309,
+        "magnetization_z_squared": 0.4541424849359754,
+        "correlation_zz": 0.3759780973260064
+    },
+    {
+        "h": 1.4000000000000001,
+        "ground_energy": -6.140330028156065,
+        "magnetization_x": 0.9023464768148657,
+        "magnetization_z_squared": 0.4445041035895343,
+        "correlation_zz": 0.36239658599760294
+    },
+    {
+        "h": 1.4500000000000002,
+        "ground_energy": -6.32147748611348,
+        "magnetization_x": 0.9090122454627074,
+        "magnetization_z_squared": 0.43565819845772186,
+        "correlation_zz": 0.3497354874765906
+    },
+    {
+        "h": 1.5,
+        "ground_energy": -6.503891557126411,
+        "magnetization_x": 0.9150270220957772,
+        "magnetization_z_squared": 0.42752000536935164,
+        "correlation_zz": 0.33790980818391747
+    },
+    {
+        "h": 1.55,
+        "ground_energy": -6.687450260212328,
+        "magnetization_x": 0.9204708957788552,
+        "magnetization_z_squared": 0.4200150075460073,
+        "correlation_zz": 0.32684356879447274
+    },
+    {
+        "h": 1.6,
+        "ground_energy": -6.872046449473241,
+        "magnetization_x": 0.9254124584938128,
+        "magnetization_z_squared": 0.4130777166676611,
+        "correlation_zz": 0.31646890503761554
+    },
+    {
+        "h": 1.6500000000000001,
+        "ground_energy": -7.0575857017263175,
+        "magnetization_x": 0.9299106219038322,
+        "magnetization_z_squared": 0.40665055140647965,
+        "correlation_zz": 0.30672519905367657
+    },
+    {
+        "h": 1.7000000000000002,
+        "ground_energy": -7.243984536895553,
+        "magnetization_x": 0.9340161362514416,
+        "magnetization_z_squared": 0.40068282969966895,
+        "correlation_zz": 0.2975582701285837
+    },
+    {
+        "h": 1.75,
+        "ground_energy": -7.43116891628618,
+        "magnetization_x": 0.9377728575964894,
+        "magnetization_z_squared": 0.3951298770402688,
+        "correlation_zz": 0.28891963770358275
+    },
+    {
+        "h": 1.8,
+        "ground_energy": -7.61907297261293,
+        "magnetization_x": 0.9412188044985248,
+        "magnetization_z_squared": 0.3899522454066404,
+        "correlation_zz": 0.2807658600745169
+    },
+    {
+        "h": 1.85,
+        "ground_energy": -7.807637933309714,
+        "magnetization_x": 0.9443870395864108,
+        "magnetization_z_squared": 0.3851150336619938,
+        "correlation_zz": 0.2730579467900944
+    },
+    {
+        "h": 1.9000000000000001,
+        "ground_energy": -7.996811205182636,
+        "magnetization_x": 0.9473064059875177,
+        "magnetization_z_squared": 0.3805872987669847,
+        "correlation_zz": 0.26576083989249744
+    },
+    {
+        "h": 1.9500000000000002,
+        "ground_energy": -8.186545593958822,
+        "magnetization_x": 0.9500021436508536,
+        "magnetization_z_squared": 0.37634154697893407,
+        "correlation_zz": 0.25884295782738476
+    },
+    {
+        "h": 2.0,
+        "ground_energy": -8.37679863685036,
+        "magnetization_x": 0.9524964063106729,
+        "magnetization_z_squared": 0.37235329475511025,
+        "correlation_zz": 0.25227579545499035
+    },
+    {
+        "h": 2.0500000000000003,
+        "ground_energy": -8.56753203002797,
+        "magnetization_x": 0.9548086962018626,
+        "magnetization_z_squared": 0.36860068996850887,
+        "correlation_zz": 0.24603357372423545
+    },
+    {
+        "h": 2.1,
+        "ground_energy": -8.758711136008284,
+        "magnetization_x": 0.9569562306025317,
+        "magnetization_z_squared": 0.3650641850665804,
+        "correlation_zz": 0.24009293298234002
+    },
+    {
+        "h": 2.15,
+        "ground_energy": -8.950304558514564,
+        "magnetization_x": 0.9589542517688869,
+        "magnetization_z_squared": 0.3617262548338025,
+        "correlation_zz": 0.23443266443404326
+    },
+    {
+        "h": 2.2,
+        "ground_energy": -9.142283774470584,
+        "magnetization_x": 0.9608162897642536,
+        "magnetization_z_squared": 0.35857115239213133,
+        "correlation_zz": 0.22903347484838704
+    },
+    {
+        "h": 2.25,
+        "ground_energy": -9.3346228145131,
+        "magnetization_x": 0.9625543859948931,
+        "magnetization_z_squared": 0.35558469795797754,
+        "correlation_zz": 0.22387778018635754
+    },
+    {
+        "h": 2.3000000000000003,
+        "ground_energy": -9.52729798482832,
+        "magnetization_x": 0.9641792838849288,
+        "magnetization_z_squared": 0.35275409565923166,
+        "correlation_zz": 0.21894952436232643
+    },
+    {
+        "h": 2.35,
+        "ground_energy": -9.72028762428755,
+        "magnetization_x": 0.9657005919954983,
+        "magnetization_z_squared": 0.3500677744011471,
+        "correlation_zz": 0.21423401984328275
+    },
+    {
+        "h": 2.4000000000000004,
+        "ground_energy": -9.913571891823302,
+        "magnetization_x": 0.9671269239728424,
+        "magnetization_z_squared": 0.34751524936178685,
+        "correlation_zz": 0.2097178072280025
+    },
+    {
+        "h": 2.45,
+        "ground_energy": -10.107132579785977,
+        "magnetization_x": 0.968466018957528,
+        "magnetization_z_squared": 0.3450870012051022,
+        "correlation_zz": 0.2053885313340679
+    },
+    {
+        "h": 2.5,
+        "ground_energy": -10.300952949684534,
+        "magnetization_x": 0.9697248454712707,
+        "magnetization_z_squared": 0.34277437053251425,
+        "correlation_zz": 0.20123483165727413
+    },
+    {
+        "h": 2.5500000000000003,
+        "ground_energy": -10.495017587265178,
+        "magnetization_x": 0.9709096912927208,
+        "magnetization_z_squared": 0.34056946546170663,
+        "correlation_zz": 0.19724624535980825
+    },
+    {
+        "h": 2.6,
+        "ground_energy": -10.689312274341816,
+        "magnetization_x": 0.9720262414187593,
+        "magnetization_z_squared": 0.3384650805334146,
+        "correlation_zz": 0.19341312119557957
+    },
+    {
+        "h": 2.6500000000000004,
+        "ground_energy": -10.88382387517628,
+        "magnetization_x": 0.9730796458662412,
+        "magnetization_z_squared": 0.33645462541138804,
+        "correlation_zz": 0.1897265429980451
+    },
+    {
+        "h": 2.7,
+        "ground_energy": -11.078540235527521,
+        "magnetization_x": 0.9740745787870793,
+        "magnetization_z_squared": 0.3345320620646297,
+        "correlation_zz": 0.18617826154235823
+    },
+    {
+        "h": 2.75,
+        "ground_energy": -11.273450092760287,
+        "magnetization_x": 0.9750152901362719,
+        "magnetization_z_squared": 0.3326918493106297,
+        "correlation_zz": 0.18276063375376655
+    },
+    {
+        "h": 2.8000000000000003,
+        "ground_energy": -11.468542995631399,
+        "magnetization_x": 0.9759056509389583,
+        "magnetization_z_squared": 0.33092889375906565,
+        "correlation_zz": 0.1794665683716889
+    },
+    {
+        "h": 2.85,
+        "ground_energy": -11.663809232564088,
+        "magnetization_x": 0.9767491930415338,
+        "magnetization_z_squared": 0.32923850633167917,
+        "correlation_zz": 0.17628947729687336
+    },
+    {
+        "h": 2.9000000000000004,
+        "ground_energy": -11.859239767384704,
+        "magnetization_x": 0.977549144097702,
+        "magnetization_z_squared": 0.3276163636497855,
+        "correlation_zz": 0.17322323195045403
+    },
+    {
+        "h": 2.95,
+        "ground_energy": -12.05482618163408,
+        "magnetization_x": 0.9783084584280881,
+        "magnetization_z_squared": 0.32605847367923363,
+        "correlation_zz": 0.17026212406088043
+    },
+    {
+        "h": 3.0,
+        "ground_energy": -12.250560622684294,
+        "magnetization_x": 0.9790298442979359,
+        "magnetization_z_squared": 0.3245611451063423,
+        "correlation_zz": 0.1674008303696869
+    }
+]

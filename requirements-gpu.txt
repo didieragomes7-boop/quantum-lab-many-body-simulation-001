@@ -1,0 +1,6 @@
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+qiskit==2.6.3
+qiskit-ibm-runtime==0.52.1
+qiskit-aer-gpu==0.18.4

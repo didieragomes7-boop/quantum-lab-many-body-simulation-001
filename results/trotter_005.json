@@ -1,0 +1,71 @@
+{
+    "N": 4,
+    "J": 1.0,
+    "h": 0.5,
+    "time": 6.5,
+    "results": [
+        {
+            "steps": 1,
+            "gate_count": 7,
+            "fidelity_cpu": 0.6073710746662181,
+            "fidelity_gpu": 0.6073710746662181,
+            "cpu_gpu_agreement": 1.0000000000000004,
+            "cpu_seconds": 0.0005164120229892433,
+            "gpu_seconds": 0.0018831019988283515
+        },
+        {
+            "steps": 2,
+            "gate_count": 14,
+            "fidelity_cpu": 0.6186543374430026,
+            "fidelity_gpu": 0.6186543374430027,
+            "cpu_gpu_agreement": 1.0000000000000022,
+            "cpu_seconds": 0.0006043519824743271,
+            "gpu_seconds": 0.0018590209656395018
+        },
+        {
+            "steps": 5,
+            "gate_count": 35,
+            "fidelity_cpu": 0.12266846853413248,
+            "fidelity_gpu": 0.12266846853413237,
+            "cpu_gpu_agreement": 0.9999999999999996,
+            "cpu_seconds": 0.0007952279993332922,
+            "gpu_seconds": 0.0025588040007278323
+        },
+        {
+            "steps": 10,
+            "gate_count": 70,
+            "fidelity_cpu": 0.7046354676701858,
+            "fidelity_gpu": 0.7046354676701855,
+            "cpu_gpu_agreement": 1.0000000000000058,
+            "cpu_seconds": 0.0014031950267963111,
+            "gpu_seconds": 0.0037809399655088782
+        },
+        {
+            "steps": 20,
+            "gate_count": 140,
+            "fidelity_cpu": 0.9485949767222561,
+            "fidelity_gpu": 0.9485949767222557,
+            "cpu_gpu_agreement": 0.9999999999999905,
+            "cpu_seconds": 0.002300312975421548,
+            "gpu_seconds": 0.004851590027101338
+        },
+        {
+            "steps": 50,
+            "gate_count": 350,
+            "fidelity_cpu": 0.9936521400212641,
+            "fidelity_gpu": 0.9936521400212668,
+            "cpu_gpu_agreement": 1.0000000000000488,
+            "cpu_seconds": 0.004797035013325512,
+            "gpu_seconds": 0.010017232038080692
+        },
+        {
+            "steps": 100,
+            "gate_count": 700,
+            "fidelity_cpu": 0.9985333134452082,
+            "fidelity_gpu": 0.9985333134452062,
+            "cpu_gpu_agreement": 1.0000000000000018,
+            "cpu_seconds": 0.01303326099878177,
+            "gpu_seconds": 0.017855510988738388
+        }
+    ]
+}
